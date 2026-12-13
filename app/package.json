@@ -24,7 +24,7 @@
     "chart.js": "^2.9.4",
     "clean-webpack-plugin": "^3.0.0",
     "dayjs": "^1.8.16",
-    "glob": "^7.1.4",
+    "glob": "^14.0.6",
     "lit-element": "^2.0.1",
     "material-components-web": "^5.1.0",
     "material-icons": "^0.3.1",
